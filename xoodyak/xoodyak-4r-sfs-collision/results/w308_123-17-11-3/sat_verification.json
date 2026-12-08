@@ -1,0 +1,56 @@
+{
+  "model": "model.xcnf",
+  "assignment": "sat_assignment.txt",
+  "mapping": "variable_mapping.json",
+  "witness": "witness.json",
+  "model_sha256": "492fea813e9f71a61625bf3874c353ef15524a24aecae4fa4cab83791ad93eca",
+  "assignment_sha256": "df4c19c0a9a64801c2f58097023a74ac6faa3a34c41ed4e97c8389ac8690412e",
+  "model_check": {
+    "format": "XCNF",
+    "variables": 3457,
+    "declared_constraints": 8655,
+    "ordinary_clauses": 6657,
+    "native_xor_constraints": 1998,
+    "all_ordinary_clauses_satisfied": true,
+    "all_native_xor_constraints_satisfied": true,
+    "complete_noncontradictory_assignment": true
+  },
+  "witness_check": {
+    "decoded_left_input": [
+      "c33a6716",
+      "8173cbc2",
+      "a8705077",
+      "845e4206",
+      "876cdc7c",
+      "ad21ea18",
+      "e22fbbed",
+      "2a373f87",
+      "03773a9e",
+      "ae83b7ed",
+      "b5708471",
+      "190dd9c9"
+    ],
+    "derived_right_input": [
+      "52a99023",
+      "f43d0b7f",
+      "6e2887fe",
+      "98dbf6ed",
+      "876cdc7c",
+      "ad21ea18",
+      "e22fbbed",
+      "2a373f87",
+      "03773a9e",
+      "ae83b7ed",
+      "b5708471",
+      "190dd9c9"
+    ],
+    "checks": {
+      "constant_variable_matches": true,
+      "decoded_left_input_matches_witness": true,
+      "derived_right_input_matches_witness": true,
+      "fixed_trail_input_matches_a0": true,
+      "trail_weight_matches_active_sboxes": true
+    }
+  },
+  "all_checks_pass": true
+}

@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-08",
+  "status": "not_bundled_redistribution_terms_not_confirmed",
+  "reason": "The official Xoodyak finalist-round submission archive and its PDF documents did not contain an explicit license or redistribution notice for the KAT text. The release therefore provides a pinned downloader instead of redistributing the KAT file.",
+  "official_zip_url": "https://csrc.nist.gov/CSRC/media/Projects/lightweight-cryptography/documents/finalist-round/updated-submissions/xoodyak.zip",
+  "official_zip_sha256": "3d10b23295eeec3b13fff2051f4a4540a922e8313d3a22df3dd8c56b3d84907a",
+  "kat_member": "xoodyak/Implementations/crypto_hash/xoodyakround3/LWC_HASH_KAT_256.txt",
+  "kat_file_name": "LWC_HASH_KAT_256.txt",
+  "kat_size_bytes": 1141768,
+  "kat_sha256": "dc12875027d8d2145a6b58c2ffe78a9ff395e8953d6259328d6e66da8ccd44fb",
+  "fetch_command": "python verify/fetch_kat.py",
+  "check_command": "python verify/fetch_kat.py --check-only",
+  "verification_command": "python verify/verify_cyclist.py --kat verify/LWC_HASH_KAT_256.txt --kat-output verify/kat_verification.json"
+}

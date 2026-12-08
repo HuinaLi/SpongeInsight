@@ -1,0 +1,77 @@
+{
+  "original_positive_controls_pass": true,
+  "tests_run": 8,
+  "tests_passed": 8,
+  "all_negative_controls_pass": true,
+  "non_destructive": true,
+  "results": [
+    {
+      "name": "left_message_bit_flip",
+      "expectation": "The modified left message must no longer collide.",
+      "rejected_as_expected": true,
+      "observed": {
+        "same_state_after_second_absorption": false,
+        "same_digest": false
+      }
+    },
+    {
+      "name": "right_message_bit_flip",
+      "expectation": "The modified right message must no longer collide.",
+      "rejected_as_expected": true,
+      "observed": {
+        "same_state_after_second_absorption": false,
+        "same_digest": false
+      }
+    },
+    {
+      "name": "single_capacity_lane_mutation",
+      "expectation": "A nonzero input capacity difference must be rejected.",
+      "rejected_as_expected": true,
+      "observed": {
+        "detected": "Witness input capacity differs"
+      }
+    },
+    {
+      "name": "round_constant_mutation",
+      "expectation": "Changing a round constant must invalidate the fixed witness.",
+      "rejected_as_expected": true,
+      "observed": {
+        "detected": "Capacity difference after the first Up is nonzero"
+      }
+    },
+    {
+      "name": "active_sbox_count_mutation",
+      "expectation": "Trail weight must disagree with a modified active count.",
+      "rejected_as_expected": true,
+      "observed": {
+        "detected": "Witness mapping check failed: ['trail_weight_matches_active_sboxes']"
+      }
+    },
+    {
+      "name": "digest_replacement",
+      "expectation": "A replaced digest must differ from the recomputed digest.",
+      "rejected_as_expected": true,
+      "observed": {
+        "detected": "recorded digest differs from independently recomputed digest",
+        "actual": "ffdf961b964cca0fa5017fd06ec650e22743c85cc88481aa8ee170d74379b572",
+        "tampered": "0fdf961b964cca0fa5017fd06ec650e22743c85cc88481aa8ee170d74379b572"
+      }
+    },
+    {
+      "name": "w308_witness_with_w352_model",
+      "expectation": "The W352 assignment must not decode to the W308 witness.",
+      "rejected_as_expected": true,
+      "observed": {
+        "detected": "Witness mapping check failed: ['decoded_left_input_matches_witness', 'derived_right_input_matches_witness']"
+      }
+    },
+    {
+      "name": "fixed_assignment_variable_flip",
+      "expectation": "Flipping variable 1 must falsify its unit clause.",
+      "rejected_as_expected": true,
+      "observed": {
+        "detected": "Unsatisfied constraints: ordinary=[2], xor=[]"
+      }
+    }
+  ]
+}

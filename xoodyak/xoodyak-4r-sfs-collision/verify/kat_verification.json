@@ -1,0 +1,40 @@
+{
+  "kat_file": "LWC_HASH_KAT_256.txt",
+  "kat_source": "NIST finalist-round updated Xoodyak submission, xoodyakround3/LWC_HASH_KAT_256.txt",
+  "permutation_rounds": 12,
+  "start_round": 0,
+  "digest_bytes": 32,
+  "vectors_tested": 1025,
+  "failures": [],
+  "all_kat_pass": true,
+  "empty_and_block_boundary_vectors": {
+    "0": {
+      "count": 1,
+      "digest": "ea152f2b47bce24efb66c479d4adf17bd324d806e85ff75ee369ee50dc8f8bd1"
+    },
+    "15": {
+      "count": 16,
+      "digest": "db4c9cfe9d385d8ca329e27aeb495a0816c1ab051a57c231a134082661d71bed"
+    },
+    "16": {
+      "count": 17,
+      "digest": "9ea695347cdddff9bc63ece30fe231441d581768fe223dd6bd7367094fd216b3"
+    },
+    "17": {
+      "count": 18,
+      "digest": "20593b39bb6d595019331601244411323f713085bb1a30218c972b96d9b7b7b3"
+    },
+    "31": {
+      "count": 32,
+      "digest": "b91e0c762169748d4e2b8d4972b63a4866caad1b5ebfb7f37deadeb4424df768"
+    },
+    "32": {
+      "count": 33,
+      "digest": "cebe4aff9eac2218017dda5f8207ba830e989187256539bd7d31ae5e94ff0c6e"
+    },
+    "33": {
+      "count": 34,
+      "digest": "249cfccd50d66e722e80e79002ce3b302b4ca067483ab9cdeb474dbf555b7633"
+    }
+  }
+}

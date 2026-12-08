@@ -1,0 +1,32 @@
+{
+  "mode": "fixed",
+  "rounds": 4,
+  "start_round": 0,
+  "lower": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "upper": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "seed": 0,
+  "variables": 3457,
+  "clauses": 6657,
+  "xors": 1998,
+  "command": [
+    "cms_no_gauss.sh",
+    "--threads=1",
+    "--random=0",
+    "--maxtime=300",
+    "--verb=1",
+    "workbench/sfs4_20261207/general_nonloop_scan/value_1/model.xcnf"
+  ],
+  "status": "SAT_MODEL_CHECKED",
+  "returncode": 10,
+  "elapsed_seconds": 13.302951749996282
+}

@@ -1,0 +1,56 @@
+{
+  "model": "model.cnf",
+  "assignment": "sat_assignment.txt",
+  "mapping": "variable_mapping.json",
+  "witness": "witness.json",
+  "model_sha256": "04cba4f4b6b3e55a753cebf1d815f1c5373e630a29cf3fec7248b4176e54a125",
+  "assignment_sha256": "e6ab3bf1cdb0e953e30286e1643d87bcb22fd9b6af4bad52678a5e3cdd6ea1e3",
+  "model_check": {
+    "format": "CNF",
+    "variables": 14599,
+    "declared_constraints": 53289,
+    "ordinary_clauses": 53289,
+    "native_xor_constraints": 0,
+    "all_ordinary_clauses_satisfied": true,
+    "all_native_xor_constraints_satisfied": true,
+    "complete_noncontradictory_assignment": true
+  },
+  "witness_check": {
+    "decoded_left_input": [
+      "3c000bc8",
+      "29c5a65e",
+      "e07dbd82",
+      "26ee046a",
+      "f9aa5310",
+      "8bf448c7",
+      "644e0026",
+      "ce8b0e7d",
+      "f215a385",
+      "e486ea9f",
+      "5a2fa950",
+      "1d0af9c3"
+    ],
+    "derived_right_input": [
+      "b8159c8e",
+      "339543c5",
+      "06b81f0a",
+      "6d56cbc0",
+      "f9aa5310",
+      "8bf448c7",
+      "644e0026",
+      "ce8b0e7d",
+      "f215a385",
+      "e486ea9f",
+      "5a2fa950",
+      "1d0af9c3"
+    ],
+    "checks": {
+      "constant_variable_matches": true,
+      "decoded_left_input_matches_witness": true,
+      "derived_right_input_matches_witness": true,
+      "fixed_trail_input_matches_a0": true,
+      "trail_weight_matches_active_sboxes": true
+    }
+  },
+  "all_checks_pass": true
+}

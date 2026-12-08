@@ -1,0 +1,45 @@
+{
+  "mode": "Cyclist hash mode",
+  "specification": "Xoodyak v1, Algorithms 2-3; R_hash=16 bytes",
+  "permutation_rounds": 4,
+  "start_round": 0,
+  "round_constants_hex": [
+    "0058",
+    "0038",
+    "03c0",
+    "00d0"
+  ],
+  "state_encoding": "12 uint32 lanes, little-endian lane serialization, lanes 0..11",
+  "absorb_calls": "one Absorb(message) per side, followed by one Squeeze(32)",
+  "common_initial_state_hex": "000000000000000000000000000000007ddc6c8718ea21adedbb2fe2873f372a9e3a7703edb783ae718470b5c9d90d18",
+  "left_message_hex": "16673ac3c2cb7381775070a806425e8400000000000000000000000000000000",
+  "right_message_hex": "2390a9527f0b3df4fe87286eedf6db9800000000200000000000000002800000",
+  "left_first_block_hex": "16673ac3c2cb7381775070a806425e84",
+  "right_first_block_hex": "2390a9527f0b3df4fe87286eedf6db98",
+  "left_second_block_hex": "00000000000000000000000000000000",
+  "right_second_block_hex": "00000000200000000000000002800000",
+  "left_after_first_up_hex": "ab4f36b415ae6d794e22c802ca477c33edfb4725bd36e9e1cbf04f0bda0076336dc47ced6e72a255d5dc0b8b332dd3ec",
+  "right_after_first_up_hex": "ab4f36b435ae6d794e22c802c8c77c33edfb4725bd36e9e1cbf04f0bda0076336dc47ced6e72a255d5dc0b8b332dd3ec",
+  "left_state_after_second_down_hex": "ab4f36b415ae6d794e22c802ca477c33ecfb4725bd36e9e1cbf04f0bda0076336dc47ced6e72a255d5dc0b8b332dd3ec",
+  "right_state_after_second_down_hex": "ab4f36b415ae6d794e22c802ca477c33ecfb4725bd36e9e1cbf04f0bda0076336dc47ced6e72a255d5dc0b8b332dd3ec",
+  "left_digest_hex": "ffdf961b964cca0fa5017fd06ec650e22743c85cc88481aa8ee170d74379b572",
+  "right_digest_hex": "ffdf961b964cca0fa5017fd06ec650e22743c85cc88481aa8ee170d74379b572",
+  "common_digest_hex": "ffdf961b964cca0fa5017fd06ec650e22743c85cc88481aa8ee170d74379b572",
+  "matches_existing_reduced_output": null,
+  "active_sboxes_per_round": [
+    123,
+    17,
+    11,
+    3
+  ],
+  "trail_weight_two_per_active_sbox": 308,
+  "checks": {
+    "common_initial_state": true,
+    "distinct_messages": true,
+    "input_capacity_difference_zero": true,
+    "first_up_capacity_difference_zero": true,
+    "second_absorption_merges_full_state": true,
+    "same_256_bit_cyclist_digest": true
+  },
+  "all_checks_pass": true
+}

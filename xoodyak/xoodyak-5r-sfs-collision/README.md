@@ -171,7 +171,7 @@ No solver output is treated as a final result without independent recomputation.
 | Contributor | Contribution |
 |---|---|
 | **Huina Li** | Defined the 5-round SFS collision objective and acceptance criteria; selected the dense-first / sparse-tail search direction; decided the torus-translation scan and sub-window localization strategy after the initial trails failed; approved solver budgets, evidence-retention policy, and public-release scope; reviewed the final collision pair and report. |
-| **KIMI** | Implemented and debugged the Xoodoo differential/XCNF encoding and fixed-trail instantiation pipeline; ran the 28-worker trail pilot and batch instant-UNSAT filtering; implemented the `(x,z)` torus-translation generator and sub-window tests; extracted and decoded the SAT witness; implemented the independent Cyclist verifier and negative controls; organized the evidence, wrote the English documentation, and packaged the release. |
+| **KIMI K3.1 PRO** | Implemented and debugged the Xoodoo differential/XCNF encoding and fixed-trail instantiation pipeline; ran the 28-worker trail pilot and batch instant-UNSAT filtering; implemented the `(x,z)` torus-translation generator and sub-window tests; extracted and decoded the SAT witness; implemented the independent Cyclist verifier and negative controls; organized the evidence, wrote the English documentation, and packaged the release. |
 
 ## License
 

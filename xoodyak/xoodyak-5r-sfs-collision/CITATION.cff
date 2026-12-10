@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or evidence package, please cite it as follows."
+title: "SpongeInsight: Practical SFS Collision for 5-round Xoodyak-Hash"
+version: "xoodyak-5r-sfs-v1.0.0"
+date-released: "2026-12-10"
+authors:
+  - family-names: Li
+    given-names: Huina
+keywords:
+  - cryptanalysis
+  - Xoodyak
+  - Xoodoo
+  - semi-free-start collision
+  - SAT solving
+  - LLM-assisted cryptanalysis
+license:
+  - MIT
+  - CC-BY-4.0
+type: software

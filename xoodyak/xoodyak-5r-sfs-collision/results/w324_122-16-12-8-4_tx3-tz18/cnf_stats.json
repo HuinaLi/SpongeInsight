@@ -1,0 +1,10 @@
+{
+  "source": "diag_variants/trans_famA_denseR0_T176_s1_tx3_tz18/fixed_portfolio/model.xcnf",
+  "destination": "diag_variants/trans_famA_denseR0_T176_s1_tx3_tz18/fixed_portfolio/model.cnf",
+  "orig_vars": 4226,
+  "orig_clauses": 8322,
+  "orig_xors": 2406,
+  "cnf_vars": 8066,
+  "cnf_clauses": 55336,
+  "max_chunk": 4
+}

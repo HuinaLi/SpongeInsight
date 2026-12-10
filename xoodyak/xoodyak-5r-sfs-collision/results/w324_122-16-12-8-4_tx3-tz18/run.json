@@ -1,0 +1,43 @@
+{
+  "mode": "fixed",
+  "rounds": 5,
+  "start_round": 0,
+  "round_constants": [
+    "0x058",
+    "0x038",
+    "0x3c0",
+    "0x0d0",
+    "0x120"
+  ],
+  "lower": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "upper": [
+    128,
+    128,
+    128,
+    128,
+    128
+  ],
+  "seed": 0,
+  "input_weight": null,
+  "parity_upper": null,
+  "parity_round": 1,
+  "total_upper": null,
+  "variables": 4226,
+  "clauses": 8322,
+  "xors": 2406,
+  "command": [
+    "/home/hnli/sat-solvers/cryptominisat-src/cryptominisat-release-v5.14.4/build/cryptominisat5",
+    "--threads=4",
+    "--random=0",
+    "--maxtime=120",
+    "--verb=1",
+    "diag_variants/trans_famA_denseR0_T176_s1_tx3_tz18/fixed_portfolio/model.xcnf"
+  ],
+  "status": "GENERATED"
+}
